@@ -1,0 +1,66 @@
+id: premium_refund
+name: Premium refund request
+intent: request_refund
+description: >
+  Refund a premium when the customer cancels in the free look period. Today an
+  agent checks dates by hand and raises a payment request, about 12 minutes.
+manual_handling_minutes: 12
+steps:
+  - id: policy_number
+    type: collect
+    entity: policy_number
+    prompt: "Please share your policy number (it looks like POL-123456)."
+    validate: "^POL-\\d{6}$"
+    ask_alone: true
+    manual_minutes: 2
+  - id: verify_policy
+    type: skill
+    skill: lookup_policy
+    inputs: [policy_number]
+    outputs: [policy_found, policy_active, customer_name, vehicle, sum_insured, premium]
+    manual_minutes: 2
+  - id: check_policy
+    type: decision
+    rules:
+      - when: "not policy_found"
+        goto: policy_not_found
+    default: eligibility
+  - id: eligibility
+    type: skill
+    skill: check_refund_eligibility
+    inputs: [policy_number]
+    outputs: [refund_eligible, days_since_start, refund_amount]
+    manual_minutes: 4
+  - id: route
+    type: decision
+    rules:
+      - when: "refund_eligible and refund_amount <= 20000"
+        goto: pay_refund
+      - when: "refund_eligible"
+        goto: approval_handoff
+    default: outside_window_handoff
+  - id: pay_refund
+    type: skill
+    skill: issue_refund
+    inputs: [policy_number, refund_amount]
+    outputs: [refund_reference]
+    manual_minutes: 3
+  - id: confirm
+    type: respond
+    message: "Your refund of Rs {refund_amount} is approved (reference {refund_reference}). It will reach your original payment method in 5 to 7 working days."
+    outcome: "refund {refund_reference} issued automatically"
+    manual_minutes: 1
+  - id: approval_handoff
+    type: human
+    queue: payments_approval
+    reason: "Refund above the auto approval limit."
+    message: "You are eligible, and because of the amount a manager approves it. I have sent the request with all details."
+  - id: outside_window_handoff
+    type: human
+    queue: policy_servicing
+    reason: "Cancellation outside the 15 day free look period."
+    message: "Your policy started {days_since_start} days ago, outside the 15 day free look period, so an advisor will review a partial refund with you."
+  - id: policy_not_found
+    type: respond
+    message: "I could not find that policy number. Please check it and try again."
+    outcome: "policy number not found"

@@ -1,0 +1,52 @@
+id: address_change
+name: Policy address change
+intent: change_address
+description: >
+  Update the communication address on a policy. Today it is a back office
+  service request that takes about 9 minutes of handling.
+manual_handling_minutes: 9
+steps:
+  - id: policy_number
+    type: collect
+    entity: policy_number
+    prompt: "Please share your policy number (it looks like POL-123456)."
+    validate: "^POL-\\d{6}$"
+    ask_alone: true
+    manual_minutes: 2
+  - id: verify_policy
+    type: skill
+    skill: lookup_policy
+    inputs: [policy_number]
+    outputs: [policy_found, policy_active, customer_name, vehicle, sum_insured, premium]
+    manual_minutes: 2
+  - id: check_policy
+    type: decision
+    rules:
+      - when: "not policy_found"
+        goto: policy_not_found
+    default: new_address
+  - id: new_address
+    type: collect
+    entity: new_address
+    prompt: "What is the new address?"
+    manual_minutes: 2
+  - id: pincode
+    type: collect
+    entity: pincode
+    prompt: "And the 6 digit pincode?"
+    validate: "^[1-8]\\d{5}$"
+    manual_minutes: 1
+  - id: save_address
+    type: skill
+    skill: update_address
+    inputs: [policy_number, new_address, pincode]
+    outputs: [address_updated]
+    manual_minutes: 2
+  - id: confirm
+    type: respond
+    message: "Thanks {customer_name}, your address is updated to pincode {pincode}. All future documents will go there."
+    outcome: "address updated automatically"
+  - id: policy_not_found
+    type: respond
+    message: "I could not find that policy number. Please check it and try again."
+    outcome: "policy number not found"

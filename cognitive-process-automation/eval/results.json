@@ -1,0 +1,89 @@
+{
+  "models": {
+    "intent_test_utterances": 40,
+    "intent_accuracy": 0.95,
+    "intent_macro_f1": 0.9346,
+    "severity_test_descriptions": 10,
+    "severity_accuracy": 0.8
+  },
+  "entities": {
+    "entity_checks": 17,
+    "entity_exact_match": 1.0
+  },
+  "knowledge": {
+    "kb_queries": 10,
+    "kb_top1_accuracy": 0.9
+  },
+  "processes": {
+    "address_change": {
+      "steps": 8,
+      "automated_steps": 8,
+      "cognitive_steps": 0,
+      "human_steps": 0,
+      "automation_coverage": 100.0,
+      "questions_before": 3,
+      "turns_after_merge": 2,
+      "manual_minutes_per_case": 9.0,
+      "minutes_saved_when_automated": 9.0,
+      "errors": [],
+      "warnings": []
+    },
+    "motor_claim_intake": {
+      "steps": 13,
+      "automated_steps": 10,
+      "cognitive_steps": 1,
+      "human_steps": 2,
+      "automation_coverage": 84.6,
+      "questions_before": 4,
+      "turns_after_merge": 2,
+      "manual_minutes_per_case": 18.0,
+      "minutes_saved_when_automated": 18.0,
+      "errors": [],
+      "warnings": []
+    },
+    "premium_refund": {
+      "steps": 10,
+      "automated_steps": 8,
+      "cognitive_steps": 0,
+      "human_steps": 2,
+      "automation_coverage": 80.0,
+      "questions_before": 1,
+      "turns_after_merge": 1,
+      "manual_minutes_per_case": 12.0,
+      "minutes_saved_when_automated": 12.0,
+      "errors": [],
+      "warnings": []
+    }
+  },
+  "simulation": {
+    "journeys": 300,
+    "routed_to_correct_process": 0.9233,
+    "resolved_without_human": 0.4033,
+    "handed_to_human": 0.52,
+    "still_open": 0.0767,
+    "handoffs_by_queue": {
+      "policy_servicing": 101,
+      "claims_adjuster": 54,
+      "payments_approval": 1
+    },
+    "outcomes_by_process": {
+      "Premium refund request": {
+        "handoff": 95,
+        "completed": 6
+      },
+      "Motor claim intake": {
+        "handoff": 61,
+        "completed": 12
+      },
+      "Policy address change": {
+        "completed": 103
+      }
+    },
+    "avg_questions_with_merging": 1.36,
+    "avg_questions_without_merging": 2.0,
+    "avg_details_prefilled_from_first_message": 0.27,
+    "manual_minutes_total": 3453.0,
+    "minutes_saved_total": 2766.0,
+    "handling_time_saved_pct": 80.1
+  }
+}

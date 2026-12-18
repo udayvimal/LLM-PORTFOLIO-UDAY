@@ -6,6 +6,7 @@ Agentic AI · LLM Applications · Vision + Voice · Python ML · Data Analytics
 
 ## Key Results
 
+- **Cognitive Process Automation** — compiles YAML business processes into a self service User Assist and a live Agent Assist for insurance service: 95% intent accuracy on unseen phrasing, 92% of 300 simulated journeys routed correctly, 32% fewer questions per journey, watsonx.ai summaries with a rule based fallback. [Project](cognitive-process-automation/)
 - **Real Doctor AI Agent** — full multimodal pipeline: patient speaks, uploads an image, Llama 3.2 Vision diagnoses, ElevenLabs speaks back. End-to-end in a single Gradio session.
 - **AI Business Reporting pipeline** — Groq Llama 3.3 70B writes a complete executive summary and Voice-of-Customer sentiment report from raw CSVs in under 30 seconds, replacing 2–4 hours of manual analyst work per cycle.
 - **Influencer Campaign Tracker** — computed ROI, ROMI, CPA, and engagement across 40 influencers on 5 platforms; AI-ranked with SCALE / MONITOR / OPTIMIZE / DROP flags and strategic recommendations from Llama 3.3 70B.

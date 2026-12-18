@@ -1,0 +1,82 @@
+id: motor_claim_intake
+name: Motor claim intake
+intent: file_claim
+description: >
+  First notice of loss for a motor policy. Today an agent spends about 18 minutes
+  per call verifying the policy, typing the incident details and deciding whether
+  the claim needs a surveyor. Minor damage can be registered without a human.
+manual_handling_minutes: 18
+steps:
+  - id: policy_number
+    type: collect
+    entity: policy_number
+    prompt: "Please share your policy number (it looks like POL-123456)."
+    validate: "^POL-\\d{6}$"
+    ask_alone: true
+    manual_minutes: 2
+  - id: verify_policy
+    type: skill
+    skill: lookup_policy
+    inputs: [policy_number]
+    outputs: [policy_found, policy_active, customer_name, vehicle, sum_insured, premium]
+    manual_minutes: 3
+  - id: check_policy
+    type: decision
+    rules:
+      - when: "not policy_found"
+        goto: policy_not_found
+      - when: "not policy_active"
+        goto: lapsed_policy_handoff
+    default: incident_date
+  - id: incident_date
+    type: collect
+    entity: incident_date
+    prompt: "When did it happen (for example 12/11/2026 or yesterday)?"
+    manual_minutes: 1
+  - id: description
+    type: collect
+    entity: description
+    prompt: "What was damaged?"
+    manual_minutes: 3
+  - id: amount
+    type: collect
+    entity: amount
+    prompt: "Roughly what is the repair estimate in rupees (for example Rs 12,000)?"
+    manual_minutes: 1
+  - id: severity
+    type: classify
+    model: severity
+    input: description
+    output: severity
+    manual_minutes: 4
+  - id: route
+    type: decision
+    rules:
+      - when: "severity == 'major' or amount > 50000"
+        goto: adjuster_handoff
+    default: register_claim
+  - id: register_claim
+    type: skill
+    skill: create_claim
+    inputs: [policy_number, incident_date, description, severity]
+    outputs: [claim_id]
+    manual_minutes: 3
+  - id: confirm_claim
+    type: respond
+    message: "Done, {customer_name}. Claim {claim_id} is registered for your {vehicle}. The garage will contact you today, and you can track it with the claim ID."
+    outcome: "claim {claim_id} registered automatically"
+    manual_minutes: 1
+  - id: adjuster_handoff
+    type: human
+    queue: claims_adjuster
+    reason: "Major damage or estimate above the auto approval limit needs a surveyor."
+    message: "This needs a surveyor, so I am passing your claim to an adjuster with everything you told me. You will get a call within 4 working hours."
+  - id: lapsed_policy_handoff
+    type: human
+    queue: policy_servicing
+    reason: "Policy is not active."
+    message: "Your policy is not active, so I cannot register a claim. I am connecting you to an advisor who can help with renewal."
+  - id: policy_not_found
+    type: respond
+    message: "I could not find that policy number. Please check it on your policy document and try again."
+    outcome: "policy number not found"
