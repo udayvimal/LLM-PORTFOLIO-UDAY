@@ -1,0 +1,386 @@
+[
+  {
+    "packet": "packet_002",
+    "ok": true,
+    "reference": "LGC-100001",
+    "seconds": 0.39,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_004",
+    "ok": true,
+    "reference": "LGC-100002",
+    "seconds": 0.33,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_009",
+    "ok": true,
+    "reference": "LGC-100003",
+    "seconds": 0.3,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_010",
+    "ok": true,
+    "reference": "LGC-100004",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_011",
+    "ok": true,
+    "reference": "LGC-100005",
+    "seconds": 0.27,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_012",
+    "ok": true,
+    "reference": "LGC-100006",
+    "seconds": 0.31,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_014",
+    "ok": true,
+    "reference": "LGC-100007",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_015",
+    "ok": true,
+    "reference": "LGC-100008",
+    "seconds": 0.27,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_018",
+    "ok": true,
+    "reference": "LGC-100009",
+    "seconds": 0.24,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_020",
+    "ok": true,
+    "reference": "LGC-100010",
+    "seconds": 0.21,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_021",
+    "ok": true,
+    "reference": "LGC-100011",
+    "seconds": 0.2,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_026",
+    "ok": true,
+    "reference": "LGC-100012",
+    "seconds": 0.22,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_027",
+    "ok": true,
+    "reference": "LGC-100013",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_028",
+    "ok": true,
+    "reference": "LGC-100014",
+    "seconds": 0.29,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_029",
+    "ok": true,
+    "reference": "LGC-100015",
+    "seconds": 0.3,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_030",
+    "ok": true,
+    "reference": "LGC-100016",
+    "seconds": 0.25,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_031",
+    "ok": true,
+    "reference": "LGC-100017",
+    "seconds": 0.2,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_032",
+    "ok": true,
+    "reference": "LGC-100018",
+    "seconds": 0.28,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_035",
+    "ok": true,
+    "reference": "LGC-100019",
+    "seconds": 0.31,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_036",
+    "ok": true,
+    "reference": "LGC-100020",
+    "seconds": 0.27,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_038",
+    "ok": true,
+    "reference": "LGC-100021",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_040",
+    "ok": true,
+    "reference": "LGC-100022",
+    "seconds": 0.28,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_041",
+    "ok": true,
+    "reference": "LGC-100023",
+    "seconds": 0.29,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_044",
+    "ok": true,
+    "reference": "LGC-100024",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_046",
+    "ok": true,
+    "reference": "LGC-100025",
+    "seconds": 0.27,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_050",
+    "ok": true,
+    "reference": "LGC-100026",
+    "seconds": 0.31,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_051",
+    "ok": true,
+    "reference": "LGC-100027",
+    "seconds": 0.22,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_052",
+    "ok": true,
+    "reference": "LGC-100028",
+    "seconds": 0.24,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_053",
+    "ok": true,
+    "reference": "LGC-100029",
+    "seconds": 0.29,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_054",
+    "ok": true,
+    "reference": "LGC-100030",
+    "seconds": 0.37,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_055",
+    "ok": true,
+    "reference": "LGC-100031",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_059",
+    "ok": true,
+    "reference": "LGC-100032",
+    "seconds": 0.3,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_060",
+    "ok": true,
+    "reference": "LGC-100033",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_061",
+    "ok": true,
+    "reference": "LGC-100034",
+    "seconds": 0.31,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_064",
+    "ok": true,
+    "reference": "LGC-100035",
+    "seconds": 0.34,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_065",
+    "ok": true,
+    "reference": "LGC-100036",
+    "seconds": 0.32,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_069",
+    "ok": true,
+    "reference": "LGC-100037",
+    "seconds": 0.32,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_071",
+    "ok": true,
+    "reference": "LGC-100038",
+    "seconds": 0.34,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_075",
+    "ok": true,
+    "reference": "LGC-100039",
+    "seconds": 0.27,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_077",
+    "ok": true,
+    "reference": "LGC-100040",
+    "seconds": 0.28,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_079",
+    "ok": true,
+    "reference": "LGC-100041",
+    "seconds": 0.32,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_080",
+    "ok": true,
+    "reference": "LGC-100042",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_081",
+    "ok": true,
+    "reference": "LGC-100043",
+    "seconds": 0.21,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_082",
+    "ok": true,
+    "reference": "LGC-100044",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_083",
+    "ok": true,
+    "reference": "LGC-100045",
+    "seconds": 0.25,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_087",
+    "ok": true,
+    "reference": "LGC-100046",
+    "seconds": 0.25,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_088",
+    "ok": true,
+    "reference": "LGC-100047",
+    "seconds": 0.26,
+    "attempts": 1,
+    "error": null
+  },
+  {
+    "packet": "packet_090",
+    "ok": true,
+    "reference": "LGC-100048",
+    "seconds": 0.3,
+    "attempts": 1,
+    "error": null
+  }
+]

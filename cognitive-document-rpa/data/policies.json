@@ -1,0 +1,482 @@
+[
+  {
+    "policy_number": "POL-686963",
+    "holder": "Meera Iyer",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-04-11",
+    "end": "2027-04-11"
+  },
+  {
+    "policy_number": "POL-942950",
+    "holder": "Rohan Iyer",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-08-26",
+    "end": "2027-08-26"
+  },
+  {
+    "policy_number": "POL-568286",
+    "holder": "Vivaan Singh",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-10-11",
+    "end": "2027-10-11"
+  },
+  {
+    "policy_number": "POL-948973",
+    "holder": "Karan Joshi",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-02-26",
+    "end": "2027-02-26"
+  },
+  {
+    "policy_number": "POL-515403",
+    "holder": "Meera Joshi",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-01-28",
+    "end": "2027-01-28"
+  },
+  {
+    "policy_number": "POL-115729",
+    "holder": "Rohan Sharma",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-01-13",
+    "end": "2027-01-13"
+  },
+  {
+    "policy_number": "POL-299447",
+    "holder": "Ananya Khan",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-11-10",
+    "end": "2027-11-10"
+  },
+  {
+    "policy_number": "POL-442143",
+    "holder": "Meera Khan",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-04-05",
+    "end": "2027-04-05"
+  },
+  {
+    "policy_number": "POL-344995",
+    "holder": "Neha Gupta",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-03-08",
+    "end": "2027-03-08"
+  },
+  {
+    "policy_number": "POL-794628",
+    "holder": "Diya Iyer",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-11-26",
+    "end": "2027-11-26"
+  },
+  {
+    "policy_number": "POL-678046",
+    "holder": "Diya Bose",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-05-04",
+    "end": "2027-05-04"
+  },
+  {
+    "policy_number": "POL-894810",
+    "holder": "Ananya Das",
+    "status": "lapsed",
+    "sum_insured": 600000,
+    "start": "2026-06-20",
+    "end": "2027-06-20"
+  },
+  {
+    "policy_number": "POL-173634",
+    "holder": "Sara Sharma",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-11-13",
+    "end": "2027-11-13"
+  },
+  {
+    "policy_number": "POL-987707",
+    "holder": "Vivaan Nair",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-10-04",
+    "end": "2027-10-04"
+  },
+  {
+    "policy_number": "POL-988468",
+    "holder": "Neha Mehta",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-11-20",
+    "end": "2027-11-20"
+  },
+  {
+    "policy_number": "POL-154864",
+    "holder": "Meera Nair",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-08-13",
+    "end": "2027-08-13"
+  },
+  {
+    "policy_number": "POL-176586",
+    "holder": "Sara Joshi",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-04-28",
+    "end": "2027-04-28"
+  },
+  {
+    "policy_number": "POL-453257",
+    "holder": "Diya Gupta",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-07-13",
+    "end": "2027-07-13"
+  },
+  {
+    "policy_number": "POL-529969",
+    "holder": "Diya Singh",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-11-21",
+    "end": "2027-11-21"
+  },
+  {
+    "policy_number": "POL-111487",
+    "holder": "Aarav Iyer",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-10-08",
+    "end": "2027-10-08"
+  },
+  {
+    "policy_number": "POL-815210",
+    "holder": "Rohan Rao",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-08-30",
+    "end": "2027-08-30"
+  },
+  {
+    "policy_number": "POL-299947",
+    "holder": "Karan Singh",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-03-13",
+    "end": "2027-03-13"
+  },
+  {
+    "policy_number": "POL-222167",
+    "holder": "Arjun Nair",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-05-16",
+    "end": "2027-05-16"
+  },
+  {
+    "policy_number": "POL-382900",
+    "holder": "Sara Gupta",
+    "status": "lapsed",
+    "sum_insured": 300000,
+    "start": "2026-11-28",
+    "end": "2027-11-28"
+  },
+  {
+    "policy_number": "POL-296406",
+    "holder": "Arjun Khan",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-08-13",
+    "end": "2027-08-13"
+  },
+  {
+    "policy_number": "POL-253468",
+    "holder": "Ananya Iyer",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-11-07",
+    "end": "2027-11-07"
+  },
+  {
+    "policy_number": "POL-910223",
+    "holder": "Sara Verma",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-11-24",
+    "end": "2027-11-24"
+  },
+  {
+    "policy_number": "POL-176963",
+    "holder": "Diya Sharma",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-05-15",
+    "end": "2027-05-15"
+  },
+  {
+    "policy_number": "POL-767510",
+    "holder": "Ananya Mehta",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-02-03",
+    "end": "2027-02-03"
+  },
+  {
+    "policy_number": "POL-752370",
+    "holder": "Meera Singh",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-05-22",
+    "end": "2027-05-22"
+  },
+  {
+    "policy_number": "POL-242331",
+    "holder": "Arjun Singh",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-02-07",
+    "end": "2027-02-07"
+  },
+  {
+    "policy_number": "POL-339477",
+    "holder": "Sara Rao",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-06-22",
+    "end": "2027-06-22"
+  },
+  {
+    "policy_number": "POL-875342",
+    "holder": "Neha Das",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-09-08",
+    "end": "2027-09-08"
+  },
+  {
+    "policy_number": "POL-605954",
+    "holder": "Sara Sharma",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-05-14",
+    "end": "2027-05-14"
+  },
+  {
+    "policy_number": "POL-208883",
+    "holder": "Diya Mehta",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-11-04",
+    "end": "2027-11-04"
+  },
+  {
+    "policy_number": "POL-875766",
+    "holder": "Karan Nair",
+    "status": "lapsed",
+    "sum_insured": 600000,
+    "start": "2026-07-29",
+    "end": "2027-07-29"
+  },
+  {
+    "policy_number": "POL-963730",
+    "holder": "Sara Iyer",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-04-27",
+    "end": "2027-04-27"
+  },
+  {
+    "policy_number": "POL-283955",
+    "holder": "Karan Sharma",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-03-07",
+    "end": "2027-03-07"
+  },
+  {
+    "policy_number": "POL-602582",
+    "holder": "Rohan Joshi",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-08-04",
+    "end": "2027-08-04"
+  },
+  {
+    "policy_number": "POL-322717",
+    "holder": "Ananya Bose",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-07-08",
+    "end": "2027-07-08"
+  },
+  {
+    "policy_number": "POL-382270",
+    "holder": "Arjun Iyer",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-10-24",
+    "end": "2027-10-24"
+  },
+  {
+    "policy_number": "POL-148861",
+    "holder": "Kabir Gupta",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-10-29",
+    "end": "2027-10-29"
+  },
+  {
+    "policy_number": "POL-699963",
+    "holder": "Kabir Sharma",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-03-02",
+    "end": "2027-03-02"
+  },
+  {
+    "policy_number": "POL-572221",
+    "holder": "Isha Joshi",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-09-19",
+    "end": "2027-09-19"
+  },
+  {
+    "policy_number": "POL-136784",
+    "holder": "Aarav Iyer",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-01-30",
+    "end": "2027-01-30"
+  },
+  {
+    "policy_number": "POL-135171",
+    "holder": "Aarav Khan",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-06-22",
+    "end": "2027-06-22"
+  },
+  {
+    "policy_number": "POL-170538",
+    "holder": "Karan Gupta",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-03-27",
+    "end": "2027-03-27"
+  },
+  {
+    "policy_number": "POL-175950",
+    "holder": "Diya Iyer",
+    "status": "lapsed",
+    "sum_insured": 600000,
+    "start": "2026-09-20",
+    "end": "2027-09-20"
+  },
+  {
+    "policy_number": "POL-872892",
+    "holder": "Karan Bose",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-11-06",
+    "end": "2027-11-06"
+  },
+  {
+    "policy_number": "POL-468924",
+    "holder": "Diya Joshi",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-06-07",
+    "end": "2027-06-07"
+  },
+  {
+    "policy_number": "POL-998939",
+    "holder": "Arjun Mehta",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-10-20",
+    "end": "2027-10-20"
+  },
+  {
+    "policy_number": "POL-115238",
+    "holder": "Sara Joshi",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-02-08",
+    "end": "2027-02-08"
+  },
+  {
+    "policy_number": "POL-710983",
+    "holder": "Aarav Khan",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-05-18",
+    "end": "2027-05-18"
+  },
+  {
+    "policy_number": "POL-195051",
+    "holder": "Neha Sharma",
+    "status": "active",
+    "sum_insured": 600000,
+    "start": "2026-10-18",
+    "end": "2027-10-18"
+  },
+  {
+    "policy_number": "POL-863580",
+    "holder": "Isha Nair",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-04-29",
+    "end": "2027-04-29"
+  },
+  {
+    "policy_number": "POL-585094",
+    "holder": "Rohan Sharma",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-04-17",
+    "end": "2027-04-17"
+  },
+  {
+    "policy_number": "POL-730493",
+    "holder": "Diya Iyer",
+    "status": "active",
+    "sum_insured": 300000,
+    "start": "2026-06-23",
+    "end": "2027-06-23"
+  },
+  {
+    "policy_number": "POL-832256",
+    "holder": "Diya Iyer",
+    "status": "active",
+    "sum_insured": 900000,
+    "start": "2026-08-03",
+    "end": "2027-08-03"
+  },
+  {
+    "policy_number": "POL-111856",
+    "holder": "Isha Gupta",
+    "status": "active",
+    "sum_insured": 450000,
+    "start": "2026-07-21",
+    "end": "2027-07-21"
+  },
+  {
+    "policy_number": "POL-312414",
+    "holder": "Rohan Singh",
+    "status": "lapsed",
+    "sum_insured": 600000,
+    "start": "2026-01-19",
+    "end": "2027-01-19"
+  }
+]

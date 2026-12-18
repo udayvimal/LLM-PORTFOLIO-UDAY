@@ -1,0 +1,6 @@
+# Business rules a claim must pass before the bot keys it in.
+# Thresholds live here so the business can change them without code.
+required_fields: [policy_number, claimant_name, incident_date, vehicle_reg, claim_amount, damage_type]
+min_field_confidence: 0.7
+estimate_tolerance_pct: 10        # claim amount vs garage estimate
+fir_required_for: [theft]

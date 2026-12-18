@@ -1,0 +1,36 @@
+{
+  "packets": 90,
+  "documents": 203,
+  "classification_accuracy_inbox": 0.9507,
+  "classification_accuracy_unseen_layout": 0.8,
+  "field_accuracy_seen_layouts": 0.9914,
+  "field_accuracy_unseen_layout": 0.9943,
+  "field_accuracy_by_field": {
+    "policy_number": 1.0,
+    "claimant_name": 0.954,
+    "incident_date": 1.0,
+    "vehicle_reg": 1.0,
+    "claim_amount": 1.0,
+    "damage_type": 1.0
+  },
+  "routing_accuracy": 0.9667,
+  "exceptions_caught": "40/40",
+  "risky_claims_auto_entered": 0,
+  "false_exceptions": 2,
+  "false_exception_causes": {
+    "upper_case_name": 2
+  },
+  "straight_through_rate": 0.5333,
+  "exceptions_by_reason": {
+    "invalid_date": 7,
+    "policy_inactive": 9,
+    "amount_exceeds_cover": 10,
+    "fir_missing": 5,
+    "estimate_mismatch": 5,
+    "missing_field": 6
+  },
+  "bot_claims_attempted": 48,
+  "bot_success_rate": 1.0,
+  "bot_avg_seconds_per_claim": 0.28,
+  "bot_retries": 0
+}

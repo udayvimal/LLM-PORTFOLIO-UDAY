@@ -1,0 +1,3940 @@
+[
+  {
+    "packet": "packet_001",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.983
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-605954",
+      "claimant_name": "Sara Sharma",
+      "incident_date": "2026-12-31",
+      "vehicle_reg": "UP35GD4509",
+      "claim_amount": 46500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 45987,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_002",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.986
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-832256",
+      "claimant_name": "Diya Iyer",
+      "incident_date": "2026-08-24",
+      "vehicle_reg": "DL24HH5508",
+      "claim_amount": 32000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 32038,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_003",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.979
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "incident_date": "2026-10-04",
+      "vehicle_reg": "UP87AE6803",
+      "claim_amount": 8500,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8254,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_004",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.986
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-942950",
+      "incident_date": "2026-09-30",
+      "vehicle_reg": "HR90BH2786",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Rohan Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18535,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_005",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-730493",
+      "claimant_name": "Diya Iyer",
+      "incident_date": "2026-09-01",
+      "vehicle_reg": "MH78AC4710",
+      "claim_amount": 325000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 333712,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_006",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.959
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.973
+      }
+    },
+    "fields": {
+      "policy_number": "POL-176963",
+      "incident_date": "2026-07-16",
+      "vehicle_reg": "MH26HH4225",
+      "claim_amount": 540000,
+      "damage_type": "theft",
+      "claimant_name": "Diya Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_007",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-339477",
+      "claimant_name": "Sara Rao",
+      "incident_date": "2026-09-18",
+      "vehicle_reg": "HR92BD4969",
+      "claim_amount": 250000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": null,
+    "has_fir": false,
+    "reasons": [
+      "fir_missing"
+    ],
+    "route": "human_review",
+    "primary_reason": "fir_missing"
+  },
+  {
+    "packet": "packet_008",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.986
+      }
+    },
+    "fields": {
+      "policy_number": "POL-453257",
+      "incident_date": "2026-07-22",
+      "vehicle_reg": "KA20AH6604",
+      "claim_amount": 380000,
+      "damage_type": "theft",
+      "claimant_name": "Diya Gupta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": false,
+    "reasons": [
+      "fir_missing"
+    ],
+    "route": "human_review",
+    "primary_reason": "fir_missing"
+  },
+  {
+    "packet": "packet_009",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.977
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-585094",
+      "incident_date": "2026-08-09",
+      "vehicle_reg": "DL78FC8709",
+      "claim_amount": 8500,
+      "damage_type": "accident",
+      "claimant_name": "Rohan Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8509,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_010",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-605954",
+      "incident_date": "2026-11-11",
+      "vehicle_reg": "DL66JJ5754",
+      "claim_amount": 8500,
+      "damage_type": "fire",
+      "claimant_name": "Sara Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8675,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_011",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-910223",
+      "claimant_name": "Sara Verma",
+      "incident_date": "2026-12-05",
+      "vehicle_reg": "DL79JE9153",
+      "claim_amount": 32000,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 32006,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_012",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.97
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-568286",
+      "incident_date": "2026-12-13",
+      "vehicle_reg": "KA82BH2527",
+      "claim_amount": 46500,
+      "damage_type": "fire",
+      "claimant_name": "Vivaan Singh"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 46259,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_013",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-176586",
+      "claimant_name": "Sara Joshi",
+      "incident_date": "2026-09-01",
+      "vehicle_reg": "DL53GH9601",
+      "claim_amount": 380000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": null,
+    "has_fir": false,
+    "reasons": [
+      "fir_missing"
+    ],
+    "route": "human_review",
+    "primary_reason": "fir_missing"
+  },
+  {
+    "packet": "packet_014",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.981
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-195051",
+      "incident_date": "2026-10-25",
+      "vehicle_reg": "DL39AE6276",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Neha Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 17768,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_015",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.985
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-208883",
+      "incident_date": "2026-11-25",
+      "vehicle_reg": "DL99JG1380",
+      "claim_amount": 125000,
+      "damage_type": "fire",
+      "claimant_name": "Diya Mehta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 125868,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_016",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.992
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-382900",
+      "claimant_name": "Sara Gupta",
+      "incident_date": "2026-12-06",
+      "vehicle_reg": "KA85CD6695",
+      "claim_amount": 71000,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 72664,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_017",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.985
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299447",
+      "incident_date": "2026-11-30",
+      "vehicle_reg": "UP59BG7907",
+      "claim_amount": 325000,
+      "damage_type": "accident",
+      "claimant_name": "Ananya Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 327495,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_018",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.98
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.981
+      }
+    },
+    "fields": {
+      "policy_number": "POL-322717",
+      "incident_date": "2026-10-12",
+      "vehicle_reg": "HR74FJ4096",
+      "claim_amount": 300000,
+      "damage_type": "theft",
+      "claimant_name": "Ananya Bose"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_019",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.981
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "incident_date": "2026-10-19",
+      "vehicle_reg": "HR36CC5638",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 17800,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_020",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.981
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299447",
+      "incident_date": "2026-12-10",
+      "vehicle_reg": "MH75FG4442",
+      "claim_amount": 46500,
+      "damage_type": "accident",
+      "claimant_name": "Ananya Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 47460,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_021",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.966
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-115238",
+      "incident_date": "2026-09-08",
+      "vehicle_reg": "KA31BJ1252",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Sara Joshi"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18423,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_022",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.99
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-322717",
+      "incident_date": "2026-12-27",
+      "vehicle_reg": "KA53EE2905",
+      "claim_amount": 71000,
+      "damage_type": "fire",
+      "claimant_name": "Ananya Bose"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 70598,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_023",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-253468",
+      "claimant_name": "Ananya Iyer",
+      "incident_date": "2026-11-23",
+      "vehicle_reg": "DL33BF5942",
+      "claim_amount": 46500,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 62775,
+    "has_fir": false,
+    "reasons": [
+      "estimate_mismatch"
+    ],
+    "route": "human_review",
+    "primary_reason": "estimate_mismatch"
+  },
+  {
+    "packet": "packet_024",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.907
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-154864",
+      "incident_date": "2026-12-16",
+      "vehicle_reg": "UP53DG3981",
+      "damage_type": "accident",
+      "claimant_name": "Meera Nair"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 126066,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_025",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.983
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-894810",
+      "claimant_name": "Ananya Das",
+      "incident_date": "2026-11-29",
+      "vehicle_reg": "DL42HG9270",
+      "claim_amount": 8500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 8250,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_026",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-222167",
+      "incident_date": "2026-10-06",
+      "vehicle_reg": "MH76KB8280",
+      "claim_amount": 71000,
+      "damage_type": "fire",
+      "claimant_name": "Arjun Nair"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 71717,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_027",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.979
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-678046",
+      "incident_date": "2026-09-06",
+      "vehicle_reg": "MH79KK1959",
+      "claim_amount": 18200,
+      "damage_type": "flood",
+      "claimant_name": "Diya Bose"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18229,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_028",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-111487",
+      "claimant_name": "Aarav Iyer",
+      "incident_date": "2026-11-16",
+      "vehicle_reg": "UP94EA1229",
+      "claim_amount": 71000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 70611,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_029",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.985
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.986
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299947",
+      "incident_date": "2026-10-07",
+      "vehicle_reg": "KA50BD8037",
+      "claim_amount": 250000,
+      "damage_type": "theft",
+      "claimant_name": "Karan Singh"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_030",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.981
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.979
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299447",
+      "incident_date": "2026-12-14",
+      "vehicle_reg": "DL87BA7834",
+      "claim_amount": 250000,
+      "damage_type": "theft",
+      "claimant_name": "Ananya Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_031",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-253468",
+      "claimant_name": "Ananya Iyer",
+      "incident_date": "2026-11-20",
+      "vehicle_reg": "MH68KE7873",
+      "claim_amount": 125000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 126757,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_032",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-815210",
+      "incident_date": "2026-11-22",
+      "vehicle_reg": "UP44KK4113",
+      "claim_amount": 32000,
+      "damage_type": "fire",
+      "claimant_name": "Rohan Rao"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 31404,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_033",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.97
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-170538",
+      "incident_date": "2026-05-02",
+      "vehicle_reg": "UP64AK1623",
+      "claim_amount": 690000,
+      "damage_type": "accident",
+      "claimant_name": "Karan Gupta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 672301,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_034",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-382900",
+      "claimant_name": "Sara Gupta",
+      "incident_date": "2026-12-08",
+      "vehicle_reg": "MH55DF6631",
+      "claim_amount": 300000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_035",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-585094",
+      "claimant_name": "Rohan Sharma",
+      "incident_date": "2026-11-22",
+      "vehicle_reg": "MH64EG3468",
+      "claim_amount": 18200,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 18734,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_036",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.979
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-115238",
+      "incident_date": "2026-09-19",
+      "vehicle_reg": "UP84BH6310",
+      "claim_amount": 125000,
+      "damage_type": "accident",
+      "claimant_name": "Sara Joshi"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 127364,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_037",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.98
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-515403",
+      "claimant_name": "Meera Joshi",
+      "incident_date": "2026-05-22",
+      "vehicle_reg": "KA20EH6373",
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 128047,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_038",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-148861",
+      "claimant_name": "Kabir Gupta",
+      "incident_date": "2026-11-20",
+      "vehicle_reg": "KA49HF4624",
+      "claim_amount": 380000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_039",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.969
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.986
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "incident_date": "2026-12-06",
+      "vehicle_reg": "MH79CK3904",
+      "claim_amount": 32000,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 32731,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_040",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-963730",
+      "incident_date": "2026-09-18",
+      "vehicle_reg": "KA47AG2049",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Sara Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18249,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_041",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299447",
+      "claimant_name": "Ananya Khan",
+      "incident_date": "2026-11-20",
+      "vehicle_reg": "DL22GD4611",
+      "claim_amount": 8500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 8479,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_042",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.98
+      }
+    },
+    "fields": {
+      "policy_number": "POL-170538",
+      "incident_date": "2026-06-09",
+      "vehicle_reg": "MH78BK1757",
+      "claim_amount": 380000,
+      "damage_type": "theft",
+      "claimant_name": "Karan Gupta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": null,
+    "has_fir": false,
+    "reasons": [
+      "fir_missing"
+    ],
+    "route": "human_review",
+    "primary_reason": "fir_missing"
+  },
+  {
+    "packet": "packet_043",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.99
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-283955",
+      "claimant_name": "Karan Sharma",
+      "incident_date": "2026-12-21",
+      "vehicle_reg": "HR24GG3395",
+      "claim_amount": 380000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_044",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.983
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-988468",
+      "incident_date": "2026-12-08",
+      "vehicle_reg": "UP45AH6053",
+      "claim_amount": 71000,
+      "damage_type": "flood",
+      "claimant_name": "Neha Mehta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 69532,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_045",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.984
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-942950",
+      "incident_date": "2027-01-05",
+      "vehicle_reg": "UP23DC6887",
+      "claim_amount": 8500,
+      "damage_type": "fire",
+      "claimant_name": "Rohan Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8485,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_046",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-529969",
+      "claimant_name": "Diya Singh",
+      "incident_date": "2026-12-01",
+      "vehicle_reg": "KA80HE8942",
+      "claim_amount": 32000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 32521,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_047",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.986
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-948973",
+      "claimant_name": "Karan Joshi",
+      "incident_date": "2026-12-25",
+      "vehicle_reg": "KA76EA4893",
+      "claim_amount": 46500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 46360,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_048",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.955
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-678046",
+      "incident_date": "2026-06-18",
+      "vehicle_reg": "DL43JC5366",
+      "claim_amount": 32000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword"
+    },
+    "estimate": 31042,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_049",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.983
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-115729",
+      "incident_date": "2026-06-05",
+      "vehicle_reg": "MH98HB9903",
+      "claim_amount": 325000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword"
+    },
+    "estimate": 323380,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_050",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-730493",
+      "claimant_name": "Diya Iyer",
+      "incident_date": "2026-08-20",
+      "vehicle_reg": "KA62JH3581",
+      "claim_amount": 8500,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 8283,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_051",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.951
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-468924",
+      "incident_date": "2026-09-12",
+      "vehicle_reg": "DL23GH2997",
+      "claim_amount": 8500,
+      "damage_type": "accident",
+      "claimant_name": "Diya Joshi"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8607,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_052",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.986
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-442143",
+      "incident_date": "2026-10-24",
+      "vehicle_reg": "DL88CE7160",
+      "claim_amount": 8500,
+      "damage_type": "flood",
+      "claimant_name": "Meera Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8630,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_053",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.986
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-987707",
+      "incident_date": "2026-11-26",
+      "vehicle_reg": "HR52EE8697",
+      "claim_amount": 125000,
+      "damage_type": "accident",
+      "claimant_name": "Vivaan Nair"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 127451,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_054",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.97
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299447",
+      "incident_date": "2026-11-26",
+      "vehicle_reg": "DL61AH2476",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Ananya Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18127,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_055",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-730493",
+      "claimant_name": "Diya Iyer",
+      "incident_date": "2026-11-05",
+      "vehicle_reg": "DL28GH6429",
+      "claim_amount": 18200,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 18323,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_056",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.992
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-135171",
+      "claimant_name": "Aarav Khan",
+      "incident_date": "2026-11-09",
+      "vehicle_reg": "UP34FE8229",
+      "claim_amount": 390000,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 396752,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_057",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.974
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-453257",
+      "incident_date": "2026-10-02",
+      "vehicle_reg": "UP88JJ3322",
+      "claim_amount": 625000,
+      "damage_type": "fire",
+      "claimant_name": "Diya Gupta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 625601,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_058",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.984
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-322717",
+      "claimant_name": "Ananya Bose",
+      "incident_date": "2026-09-01",
+      "vehicle_reg": "DL71KG6465",
+      "claim_amount": 325000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 322293,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_059",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-998939",
+      "claimant_name": "Arjun Mehta",
+      "incident_date": "2026-11-09",
+      "vehicle_reg": "KA79JB5331",
+      "claim_amount": 71000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 72352,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_060",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.98
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-730493",
+      "incident_date": "2026-09-09",
+      "vehicle_reg": "UP40KF3717",
+      "claim_amount": 125000,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 121822,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_061",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-135171",
+      "claimant_name": "Aarav Khan",
+      "incident_date": "2026-09-13",
+      "vehicle_reg": "MH88KA3597",
+      "claim_amount": 125000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 122322,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_062",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-222167",
+      "claimant_name": "Arjun Nair",
+      "incident_date": "2026-06-23",
+      "vehicle_reg": "KA52AA3371",
+      "claim_amount": 475000,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 474142,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_063",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.952
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-322717",
+      "incident_date": "2026-09-23",
+      "vehicle_reg": "MH98GG2922",
+      "claim_amount": 46500,
+      "damage_type": "flood",
+      "claimant_name": "Ananya Bose"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 62775,
+    "has_fir": false,
+    "reasons": [
+      "estimate_mismatch"
+    ],
+    "route": "human_review",
+    "primary_reason": "estimate_mismatch"
+  },
+  {
+    "packet": "packet_064",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.985
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-752370",
+      "incident_date": "2026-06-02",
+      "vehicle_reg": "HR47KG7168",
+      "claim_amount": 32000,
+      "damage_type": "flood",
+      "claimant_name": "Meera Singh"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 31625,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_065",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-442143",
+      "claimant_name": "Meera Khan",
+      "incident_date": "2026-06-11",
+      "vehicle_reg": "MH16HB9621",
+      "claim_amount": 71000,
+      "damage_type": "flood"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 72875,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_066",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.977
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-135171",
+      "incident_date": "2026-11-13",
+      "vehicle_reg": "KA31DG3009",
+      "claim_amount": 46500,
+      "damage_type": "flood",
+      "claimant_name": "Aarav Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 62775,
+    "has_fir": false,
+    "reasons": [
+      "estimate_mismatch"
+    ],
+    "route": "human_review",
+    "primary_reason": "estimate_mismatch"
+  },
+  {
+    "packet": "packet_067",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "claimant_name": "Diya Iyer",
+      "incident_date": "2026-11-01",
+      "vehicle_reg": "UP13FC2026",
+      "claim_amount": 18200,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 18087,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_068",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.979
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-815210",
+      "claimant_name": "Rohan Rao",
+      "vehicle_reg": "UP51HC8743",
+      "claim_amount": 32000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 31415,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_069",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.978
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-875342",
+      "incident_date": "2026-10-05",
+      "vehicle_reg": "KA35JD4137",
+      "claim_amount": 125000,
+      "damage_type": "accident",
+      "claimant_name": "Neha Das"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 128460,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_070",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-344995",
+      "incident_date": "2026-10-26",
+      "vehicle_reg": "HR31DE2976",
+      "claim_amount": 46500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword"
+    },
+    "estimate": 47114,
+    "has_fir": false,
+    "reasons": [
+      "missing_field"
+    ],
+    "route": "human_review",
+    "primary_reason": "missing_field"
+  },
+  {
+    "packet": "packet_071",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.988
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-529969",
+      "claimant_name": "DIYA SINGH",
+      "incident_date": "2026-12-17",
+      "vehicle_reg": "HR85JD5930",
+      "claim_amount": 71000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 71596,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_072",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.976
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-963730",
+      "incident_date": "2027-01-06",
+      "vehicle_reg": "HR86KE9802",
+      "claim_amount": 8500,
+      "damage_type": "accident",
+      "claimant_name": "Sara Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 8289,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_073",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.984
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-173634",
+      "incident_date": "2026-12-11",
+      "vehicle_reg": "DL29AK8563",
+      "claim_amount": 925000,
+      "damage_type": "accident",
+      "claimant_name": "Sara Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 900592,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_074",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.98
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-299947",
+      "claimant_name": "Karan Singh",
+      "incident_date": "2026-11-20",
+      "vehicle_reg": "KA47JJ9711",
+      "claim_amount": 250000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": null,
+    "has_fir": false,
+    "reasons": [
+      "fir_missing"
+    ],
+    "route": "human_review",
+    "primary_reason": "fir_missing"
+  },
+  {
+    "packet": "packet_075",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.957
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.989
+      }
+    },
+    "fields": {
+      "policy_number": "POL-195051",
+      "incident_date": "2026-12-12",
+      "vehicle_reg": "DL43HJ4624",
+      "claim_amount": 125000,
+      "damage_type": "accident",
+      "claimant_name": "Neha Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 121515,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_076",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.985
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "incident_date": "2026-11-05",
+      "vehicle_reg": "KA12KH8121",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18589,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_077",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-173634",
+      "claimant_name": "Sara Sharma",
+      "incident_date": "2026-12-08",
+      "vehicle_reg": "KA40KC1884",
+      "claim_amount": 71000,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 72361,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_078",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.98
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-175950",
+      "incident_date": "2026-12-17",
+      "vehicle_reg": "DL58ED3618",
+      "claim_amount": 71000,
+      "damage_type": "accident",
+      "claimant_name": "Diya Iyer"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 71408,
+    "has_fir": false,
+    "reasons": [
+      "policy_inactive"
+    ],
+    "route": "human_review",
+    "primary_reason": "policy_inactive"
+  },
+  {
+    "packet": "packet_079",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-339477",
+      "claimant_name": "Sara Rao",
+      "incident_date": "2026-08-21",
+      "vehicle_reg": "HR26HK3204",
+      "claim_amount": 125000,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 126837,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_080",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.987
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.988
+      }
+    },
+    "fields": {
+      "policy_number": "POL-963730",
+      "claimant_name": "Sara Iyer",
+      "incident_date": "2026-05-25",
+      "vehicle_reg": "KA48HG2253",
+      "claim_amount": 46500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy #'",
+      "claimant_name": "label 'Policyholder'",
+      "incident_date": "label 'Incident Date'",
+      "vehicle_reg": "label 'Reg. Number'",
+      "claim_amount": "label 'Estimated Loss'",
+      "damage_type": "label 'Type of Claim'"
+    },
+    "estimate": 47234,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_081",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.978
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-453257",
+      "incident_date": "2026-12-06",
+      "vehicle_reg": "MH69BD6963",
+      "claim_amount": 18200,
+      "damage_type": "accident",
+      "claimant_name": "Diya Gupta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 18662,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_082",
+    "documents": {
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "fir.pdf": {
+        "type": "police_fir",
+        "confidence": 0.991
+      }
+    },
+    "fields": {
+      "policy_number": "POL-382270",
+      "claimant_name": "Arjun Iyer",
+      "incident_date": "2026-11-01",
+      "vehicle_reg": "KA98KC8579",
+      "claim_amount": 380000,
+      "damage_type": "theft"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": null,
+    "has_fir": true,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_083",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.984
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-296406",
+      "incident_date": "2026-09-10",
+      "vehicle_reg": "DL71DG4513",
+      "claim_amount": 71000,
+      "damage_type": "accident",
+      "claimant_name": "Arjun Khan"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 70883,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_084",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.934
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-605954",
+      "incident_date": "2026-10-04",
+      "vehicle_reg": "HR16EF5497",
+      "claim_amount": 990000,
+      "damage_type": "accident",
+      "claimant_name": "Sara Sharma"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 1004352,
+    "has_fir": false,
+    "reasons": [
+      "amount_exceeds_cover"
+    ],
+    "route": "human_review",
+    "primary_reason": "amount_exceeds_cover"
+  },
+  {
+    "packet": "packet_085",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.989
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-468924",
+      "claimant_name": "Diya Joshi",
+      "incident_date": "2026-08-19",
+      "vehicle_reg": "UP17CF3246",
+      "claim_amount": 8500,
+      "damage_type": "accident"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 11475,
+    "has_fir": false,
+    "reasons": [
+      "estimate_mismatch"
+    ],
+    "route": "human_review",
+    "primary_reason": "estimate_mismatch"
+  },
+  {
+    "packet": "packet_086",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.974
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.99
+      }
+    },
+    "fields": {
+      "policy_number": "POL-242331",
+      "incident_date": "2027-01-02",
+      "vehicle_reg": "UP76AE7454",
+      "claim_amount": 32000,
+      "damage_type": "accident",
+      "claimant_name": "Arjun Singh"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 31400,
+    "has_fir": false,
+    "reasons": [
+      "invalid_date"
+    ],
+    "route": "human_review",
+    "primary_reason": "invalid_date"
+  },
+  {
+    "packet": "packet_087",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.975
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.986
+      }
+    },
+    "fields": {
+      "policy_number": "POL-988468",
+      "incident_date": "2026-12-08",
+      "vehicle_reg": "MH79CJ9980",
+      "claim_amount": 46500,
+      "damage_type": "accident",
+      "claimant_name": "Neha Mehta"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 46963,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_088",
+    "documents": {
+      "attachment.pdf": {
+        "type": "other",
+        "confidence": 0.979
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.991
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.993
+      }
+    },
+    "fields": {
+      "policy_number": "POL-529969",
+      "claimant_name": "Diya Singh",
+      "incident_date": "2026-12-10",
+      "vehicle_reg": "DL59JF4703",
+      "claim_amount": 46500,
+      "damage_type": "fire"
+    },
+    "confidence": {
+      "policy_number": 0.98,
+      "claimant_name": 0.98,
+      "incident_date": 0.98,
+      "vehicle_reg": 0.98,
+      "claim_amount": 0.98,
+      "damage_type": 0.98
+    },
+    "sources": {
+      "policy_number": "label 'Policy Number'",
+      "claimant_name": "label 'Name of Insured'",
+      "incident_date": "label 'Date of Loss'",
+      "vehicle_reg": "label 'Vehicle Registration No.'",
+      "claim_amount": "label 'Claim Amount (INR)'",
+      "damage_type": "label 'Nature of Loss'"
+    },
+    "estimate": 46810,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  },
+  {
+    "packet": "packet_089",
+    "documents": {
+      "claim_email.txt": {
+        "type": "claim_form",
+        "confidence": 0.983
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.992
+      }
+    },
+    "fields": {
+      "policy_number": "POL-572221",
+      "incident_date": "2026-12-05",
+      "vehicle_reg": "UP94BD6789",
+      "claim_amount": 8500,
+      "damage_type": "flood",
+      "claimant_name": "Isha Joshi"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 11475,
+    "has_fir": false,
+    "reasons": [
+      "estimate_mismatch"
+    ],
+    "route": "human_review",
+    "primary_reason": "estimate_mismatch"
+  },
+  {
+    "packet": "packet_090",
+    "documents": {
+      "attachment.pdf": {
+        "type": "claim_form",
+        "confidence": 0.85
+      },
+      "claim_form.pdf": {
+        "type": "claim_form",
+        "confidence": 0.977
+      },
+      "estimate.pdf": {
+        "type": "repair_estimate",
+        "confidence": 0.987
+      }
+    },
+    "fields": {
+      "policy_number": "POL-572221",
+      "incident_date": "2026-10-05",
+      "vehicle_reg": "HR60HA9026",
+      "claim_amount": 46500,
+      "damage_type": "accident",
+      "claimant_name": "Isha Joshi"
+    },
+    "confidence": {
+      "policy_number": 0.85,
+      "incident_date": 0.85,
+      "vehicle_reg": 0.85,
+      "claim_amount": 0.85,
+      "damage_type": 0.85,
+      "claimant_name": 0.75
+    },
+    "sources": {
+      "policy_number": "pattern",
+      "incident_date": "pattern",
+      "vehicle_reg": "pattern",
+      "claim_amount": "pattern",
+      "damage_type": "keyword",
+      "claimant_name": "local rules"
+    },
+    "estimate": 47067,
+    "has_fir": false,
+    "reasons": [],
+    "route": "straight_through",
+    "primary_reason": "straight_through"
+  }
+]

@@ -1,0 +1,372 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Claims Cognitive Automation Skills",
+    "description": "Skills that read motor claim documents, check them against business rules and key them into the claims portal.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/skills/extract-claim": {
+      "post": {
+        "summary": "Extract claim fields from a document",
+        "operationId": "extractClaim",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DocumentIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExtractOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/skills/validate-claim": {
+      "post": {
+        "summary": "Check a claim against the business rules",
+        "operationId": "validateClaim",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ValidateIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ValidateOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/skills/submit-claim": {
+      "post": {
+        "summary": "Key a validated claim into the claims portal with the RPA bot",
+        "operationId": "submitClaim",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Claim"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubmitOut"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Claim": {
+        "properties": {
+          "policy_number": {
+            "type": "string",
+            "title": "Policy Number",
+            "examples": [
+              "POL-104233"
+            ]
+          },
+          "claimant_name": {
+            "type": "string",
+            "title": "Claimant Name"
+          },
+          "incident_date": {
+            "type": "string",
+            "title": "Incident Date",
+            "description": "ISO date, YYYY-MM-DD"
+          },
+          "vehicle_reg": {
+            "type": "string",
+            "title": "Vehicle Reg",
+            "examples": [
+              "HR26DK8337"
+            ]
+          },
+          "claim_amount": {
+            "type": "integer",
+            "title": "Claim Amount"
+          },
+          "damage_type": {
+            "type": "string",
+            "title": "Damage Type",
+            "description": "accident, theft, flood or fire"
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_number",
+          "claimant_name",
+          "incident_date",
+          "vehicle_reg",
+          "claim_amount",
+          "damage_type"
+        ],
+        "title": "Claim"
+      },
+      "DocumentIn": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text",
+            "description": "Plain text of a claim form or claim email"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "DocumentIn"
+      },
+      "ExtractOut": {
+        "properties": {
+          "fields": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Fields"
+          },
+          "confidence": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Confidence"
+          },
+          "missing": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Missing"
+          }
+        },
+        "type": "object",
+        "required": [
+          "fields",
+          "confidence",
+          "missing"
+        ],
+        "title": "ExtractOut"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "SubmitOut": {
+        "properties": {
+          "reference": {
+            "type": "string",
+            "title": "Reference"
+          },
+          "attempts": {
+            "type": "integer",
+            "title": "Attempts"
+          },
+          "seconds": {
+            "type": "number",
+            "title": "Seconds"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reference",
+          "attempts",
+          "seconds"
+        ],
+        "title": "SubmitOut"
+      },
+      "ValidateIn": {
+        "properties": {
+          "policy_number": {
+            "type": "string",
+            "title": "Policy Number",
+            "examples": [
+              "POL-104233"
+            ]
+          },
+          "claimant_name": {
+            "type": "string",
+            "title": "Claimant Name"
+          },
+          "incident_date": {
+            "type": "string",
+            "title": "Incident Date",
+            "description": "ISO date, YYYY-MM-DD"
+          },
+          "vehicle_reg": {
+            "type": "string",
+            "title": "Vehicle Reg",
+            "examples": [
+              "HR26DK8337"
+            ]
+          },
+          "claim_amount": {
+            "type": "integer",
+            "title": "Claim Amount"
+          },
+          "damage_type": {
+            "type": "string",
+            "title": "Damage Type",
+            "description": "accident, theft, flood or fire"
+          },
+          "estimate_amount": {
+            "type": "integer",
+            "title": "Estimate Amount",
+            "description": "Total from the garage estimate, 0 if there is none",
+            "default": 0
+          },
+          "has_fir": {
+            "type": "boolean",
+            "title": "Has Fir",
+            "description": "True if a police FIR is attached",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "policy_number",
+          "claimant_name",
+          "incident_date",
+          "vehicle_reg",
+          "claim_amount",
+          "damage_type"
+        ],
+        "title": "ValidateIn"
+      },
+      "ValidateOut": {
+        "properties": {
+          "route": {
+            "type": "string",
+            "title": "Route",
+            "description": "straight_through or human_review"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          }
+        },
+        "type": "object",
+        "required": [
+          "route",
+          "reasons"
+        ],
+        "title": "ValidateOut"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}
