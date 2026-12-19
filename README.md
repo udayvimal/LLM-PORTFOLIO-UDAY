@@ -6,6 +6,7 @@ Agentic AI · LLM Applications · Vision + Voice · Python ML · Data Analytics
 
 ## Key Results
 
+- **Pilgrim Pack Artwork Checker** — checks a product label against packaging rules in about 1.5 seconds (Tesseract OCR + config rules, no hardcoding), boxes every problem with its rule number, and runs a 5 step approval workflow with a hash chained audit log. Caught every problem across 12 test artworks with 0 false alarms; 25 tests pass.
 - **Real Doctor AI Agent** — full multimodal pipeline: patient speaks, uploads an image, Llama 3.2 Vision diagnoses, ElevenLabs speaks back. End-to-end in a single Gradio session.
 - **AI Business Reporting pipeline** — Groq Llama 3.3 70B writes a complete executive summary and Voice-of-Customer sentiment report from raw CSVs in under 30 seconds, replacing 2–4 hours of manual analyst work per cycle.
 - **Influencer Campaign Tracker** — computed ROI, ROMI, CPA, and engagement across 40 influencers on 5 platforms; AI-ranked with SCALE / MONITOR / OPTIMIZE / DROP flags and strategic recommendations from Llama 3.3 70B.
@@ -23,6 +24,7 @@ These projects were built individually during my B.Tech — across coursework, i
 
 | Folder | Description |
 |---|---|
+| [pilgrim-pack-artwork-checker](pilgrim-pack-artwork-checker/) | Production style label compliance checker for a D2C beauty brand: FastAPI + React + PostgreSQL, OCR rule engine with highlighted findings, 5 role approval workflow, tamper evident audit log, Docker and Railway deploy |
 | [REAL_DOCTOR_AIAGENT](REAL_DOCTOR_AIAGENT/) | Multimodal medical agent: patient voice (Whisper STT) + image (Llama 3.2 Vision) → doctor-style voice response (ElevenLabs TTS) via Gradio |
 | [FINANCE_AI_AGENT](FINANCE_AI_AGENT/) | Banking AI analyst with interactive dashboard: HuggingFace Transformers + RAG pipeline; predicts spending risk, EMI load, savings patterns |
 | [Medical_AIAGENT](Medical_AIAGENT/) | Mini medical agent suite: symptom checker, medicine suggestion, diet assistant — built with Mistral and custom LLM integration |
