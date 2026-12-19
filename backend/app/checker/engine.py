@@ -95,6 +95,20 @@ class _L:
         return self.src.box
 
 
+def _word_box(lines: list[_L], token: str) -> Box | None:
+    """Box around the words that spell `token` (one or more words) in the given lines."""
+    target = _norm(token).split()
+    if not target:
+        return None
+    for l in lines:
+        words = l.src.words
+        normed = [_norm(w.text) for w in words]
+        for i in range(len(words) - len(target) + 1):
+            if normed[i: i + len(target)] == target:
+                return Box.union([w.box for w in words[i: i + len(target)]])
+    return None
+
+
 # ---------- the engine ----------
 
 class Checker:
@@ -200,7 +214,7 @@ class Checker:
                 correct = next((w for w in product.name.split() if _norm(w) == word), word)
                 out.append(Finding("2.2", "SPELLING_ERROR",
                                    f'Product name spelled "{original}" instead of "{correct}" (master: {product.name}).',
-                                   panel="front", box=box))
+                                   panel="front", box=_word_box(title, original) or box))
             else:
                 out.append(Finding("1.1", "PRODUCT_NAME_MISMATCH",
                                    f'Product name on pack does not match master "{product.name}".', panel="front", box=box))
@@ -378,7 +392,8 @@ class Checker:
                 positions.append(close[2])
                 used.add(close[2])
                 out.append(Finding("2.2", "SPELLING_ERROR",
-                                   f'Ingredient spelled "{printed[close[2]]}" instead of "{ing}".', panel="back", box=box))
+                                   f'Ingredient spelled "{printed[close[2]]}" instead of "{ing}".', panel="back",
+                                   box=_word_box(section, printed[close[2]]) or box))
             else:
                 out.append(Finding("1.11", "INGREDIENT_MISSING", f'"{ing}" is in the master formula but not on the pack.',
                                    panel="back", box=box))

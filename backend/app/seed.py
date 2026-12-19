@@ -28,7 +28,7 @@ USERS = [
     ("Arjun Nair", "brand_manager"),
     ("Neha Iyer", "regulatory"),
     ("Vikram Singh", "quality"),
-    ("PrintWorks (vendor)", "print_vendor"),
+    ("PrintWorks Ltd", "print_vendor"),
 ]
 
 
@@ -43,7 +43,7 @@ def seed(reset: bool = False) -> None:
 
     users = {}
     for name, role in USERS:
-        email = name.split()[0].lower().replace("(", "") + "@example.com"
+        email = name.split()[0].lower() + "@example.com"
         u = User(name=name, email=email, role=role)
         db.add(u)
         users.setdefault(role, u)
@@ -53,39 +53,45 @@ def seed(reset: bool = False) -> None:
 
     designer = users["designer"]
     start = now() - timedelta(days=3)
-    artworks = {}
-    for i, path in enumerate(sorted(p for p in DATA.glob("A*.png") if "_v2" not in p.name)):
-        code = path.name.split("_")[0]
-        art = Artwork(code=code)
-        db.add(art)
-        db.flush()
-        upload_version(db, art, designer, path.read_bytes(), path.name, at=start + timedelta(minutes=10 * i))
-        artworks[code] = art
-    db.flush()
+    files = {p.name.split("_")[0]: p for p in sorted(DATA.glob("A*.png")) if "_v2" not in p.name}
+    v2_file = next(DATA.glob("A02_v2*.png"))
 
-    def walk(code: str, steps: list[tuple[str, str, str, float]]):
-        """steps: (role, decision, comment, hours after the previous step)."""
-        version = artworks[code].versions[-1]
-        t = version.step_started_at
-        for role, decision, comment, hours in steps:
+    # Review plan: (artwork, [(role, decision, comment, hours after the previous step)]).
+    plans = {
+        "A02": [("design_lead", "approve", "Layout fine. Automated check flags MRP, over to brand.", 2),
+                ("brand_manager", "approve", "Claims match the approved list.", 5),
+                ("regulatory", "reject", "MRP printed as Rs 499. Product master says Rs 449. Fix and resubmit.", 3),
+                ("upload_v2", "", "", 4),
+                ("design_lead", "approve", "", 1), ("brand_manager", "approve", "", 2), ("regulatory", "approve", "", 6),
+                ("quality", "approve", "", 3), ("print_vendor", "approve", "Printable. Colours within tolerance.", 8)],
+        "A01": [("design_lead", "approve", "", 3), ("brand_manager", "approve", "", 9), ("regulatory", "approve", "", 20)],
+        "A08": [("design_lead", "approve", "", 5)],
+        "A12": [("design_lead", "approve", "", 2), ("brand_manager", "approve", "", 4)],
+        "A04": [("design_lead", "reject", "Remove 'Cures hair fall' and '100% guaranteed'. Not allowed claims.", 1)],
+    }
+
+    # Build one timeline and replay it in time order, so the audit log reads chronologically.
+    timeline = []
+    for i, code in enumerate(files):
+        t = start + timedelta(minutes=10 * i)
+        timeline.append((t, code, "upload", "", ""))
+        for role, decision, comment, hours in plans.get(code, []):
             t = t + timedelta(hours=hours)
-            decide(db, version, users[role], decision, comment, at=t)
-        return t
+            timeline.append((t, code, role, decision, comment))
+    timeline.sort(key=lambda e: e[0])
 
-    # A02: v1 rejected for the MRP, v2 fixed and approved end to end.
-    t = walk("A02", [("design_lead", "approve", "Layout fine. Automated check flags MRP, over to brand.", 2),
-                     ("brand_manager", "approve", "Claims match the approved list.", 5),
-                     ("regulatory", "reject", "MRP printed as Rs 499. Product master says Rs 449. Fix and resubmit.", 3)])
-    v2_path = next(DATA.glob("A02_v2*.png"))
-    upload_version(db, artworks["A02"], designer, v2_path.read_bytes(), v2_path.name, at=t + timedelta(hours=4))
-    walk("A02", [("design_lead", "approve", "", 1), ("brand_manager", "approve", "", 2), ("regulatory", "approve", "", 6),
-                 ("quality", "approve", "", 3), ("print_vendor", "approve", "Printable. Colours within tolerance.", 8)])
-
-    # Some others part way through review.
-    walk("A01", [("design_lead", "approve", "", 3), ("brand_manager", "approve", "", 9), ("regulatory", "approve", "", 20)])
-    walk("A08", [("design_lead", "approve", "", 5)])
-    walk("A12", [("design_lead", "approve", "", 2), ("brand_manager", "approve", "", 4)])
-    walk("A04", [("design_lead", "reject", "Remove 'Cures hair fall' and '100% guaranteed'. Not allowed claims.", 1)])
+    artworks: dict[str, Artwork] = {}
+    for t, code, role, decision, comment in timeline:
+        if role == "upload":
+            art = Artwork(code=code)
+            db.add(art)
+            db.flush()
+            artworks[code] = art
+            upload_version(db, art, designer, files[code].read_bytes(), files[code].name, at=t)
+        elif role == "upload_v2":
+            upload_version(db, artworks[code], designer, v2_file.read_bytes(), v2_file.name, at=t)
+        else:
+            decide(db, artworks[code].versions[-1], users[role], decision, comment, at=t)
     db.commit()
     print(f"Seeded {len(USERS)} users, {len(artworks)} artworks")
 
