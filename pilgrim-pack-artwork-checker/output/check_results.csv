@@ -1,0 +1,21 @@
+artwork,error_type,detail
+A01,NONE,All checks passed (Red Vine Face Serum)
+A02,MRP_MISMATCH,Rule 1.3: MRP printed as Rs 499 but master says Rs 449.
+A03,NET_QUANTITY_MISSING,Rule 1.2: No net quantity on either panel (master: 30 ml).
+A04,MEDICAL_CLAIM,"Rule 3.2: Medical or therapeutic word ""cures"" in: ""Cures hair fall in 2 weeks""."
+A04,ABSOLUTE_CLAIM,"Rule 3.3: Absolute or guarantee word ""100%"" in: ""100% guaranteed results""."
+A04,ABSOLUTE_CLAIM,"Rule 3.3: Absolute or guarantee word ""guaranteed"" in: ""100% guaranteed results""."
+A05,INGREDIENT_MISSING,"Rule 1.11: ""Ascorbyl Glucoside"" is in the master formula but not on the pack."
+A06,BATCH_NUMBER_MISSING,"Rule 1.5: Missing: Batch number labelled ""Batch No.""."
+A06,EXPIRY_DATE_MISSING,"Rule 1.7: Missing: ""Use before"" or ""Expiry"" with month and year."
+A07,SPELLING_ERROR,"Rule 2.2: Product name spelled ""Niacinamde"" instead of ""Niacinamide"" (master: 10% Niacinamide Face Serum)."
+A07,SPELLING_ERROR,"Rule 2.2: Section heading spelled ""DIRECTONS"" instead of ""DIRECTIONS""."
+A07,SPELLING_ERROR,"Rule 2.2: Ingredient spelled ""Niacinamde"" instead of ""Niacinamide""."
+A08,NONE,All checks passed (Hyaluronic Moisturiser)
+A09,NET_QUANTITY_WRONG_UNIT,"Rule 1.2: Net quantity printed as ""200 g"" but this is a liquid; master says 200 ml."
+A10,MANUFACTURER_DETAILS_MISSING,"Rule 1.8: No ""Manufactured by"" name and address on the pack (a marketer address alone does not count)."
+A10,LICENCE_NUMBER_MISSING,Rule 1.9: Missing: Manufacturing licence number.
+A10,CUSTOMER_CARE_MISSING,Rule 1.10: No customer care email or phone number.
+A11,TAX_INCLUSIVE_NOTE_MISSING,"Rule 1.4: ""Inclusive of all taxes"" is not printed next to the MRP."
+A11,MRP_TEXT_TOO_SMALL,Rule 2.1: MRP is printed far smaller than the ingredient list (about 4px vs 12px).
+A12,NONE,All checks passed (Vitamin C Day Cream)
