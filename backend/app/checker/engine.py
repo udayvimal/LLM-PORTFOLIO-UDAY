@@ -449,4 +449,9 @@ class Checker:
             if key not in seen:
                 seen.add(key)
                 out.append(f)
-        return out
+
+        def order(f: Finding) -> tuple:
+            parts = f.rule_id.split(".")
+            return (0, int(parts[0]), int(parts[1])) if f.rule_id[0].isdigit() else (1, 0, 0)
+
+        return sorted(out, key=order)
